@@ -1,0 +1,8 @@
+Hours_Studied,Attendance,Pass,Attendance_encoded,Pass_encoded,Predicted_Pass
+2,Low,No,1,0,No
+4,Low,No,1,0,No
+6,Medium,Yes,2,1,Yes
+8,High,Yes,0,1,Yes
+5,High,Yes,0,1,Yes
+3,Medium,No,2,0,No
+7,High,Yes,0,1,Yes
